@@ -9,10 +9,16 @@ A Collaborative Mixed Reality Visualization Framework for Immersive Analytics
 </p>
 
 ## Table of Contents
-### Documentation
-### User Manual
-### Troubleshooting
 
+ - [Documentation](#documentation)
+  * [Features](#features)
+- [User Manual](#user-manual)
+  * [Prerequisites](#prerequisites)
+  * [Project Setup](#project-setup)
+  * [Tests](#tests)
+- [Troubleshooting](#troubleshooting)
+
+   
 ## Documentation
 ### Features
 **Connection Lines**
