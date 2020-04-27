@@ -29,6 +29,11 @@ Connection Lines a feature for the ViaProMa project by Julian Staab, Emilie Hast
 
 **How to use this feature:** First you need to enter the Connection Lines menu by clicking the "Connection Lines" button in the Main Menu. To create a line, first press "Enter Line Draw" and then select two issues or visualizations. You can select one of 8 colors and one of two line widths for your line. The object selection can be changed by selecting other objects, thus overwriting the previous selection. Currently selected objects are marked in color. By pressing "Draw Line" the connection line is created. To delete, you can either use "Delete All Lines" to delete all lines or press "Enter Single Delete" to activate the delete mode, which works like creating lines.
 
+**Overview:**
+
+* **connectionlines_WindowAdjustment** - This branch contains the current and latest version of the connection line feature and extends it with a functioning saving logic. In addition, the interface of the feature has been moved to a separate window that is movable via a bounding box and an adjust bar. These additions should be added to the master branch.
+* **connectionlines_sharinglogic** - This branch contains the finalized version of the connection line feature from the Mixed Reality Lab 2019/2020. The primary drawing logic as well as the sharing of the lines is implemented.
+
 
 ## User Manual
 
