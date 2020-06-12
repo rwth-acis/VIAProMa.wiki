@@ -12,7 +12,7 @@ In the closed state, the main menu is a small green cube.
 It has a big yellow button on the top.
 If you press this button, the menu will expand into its opened state.
 
-![Closed Main Menu](figures/MainMenu/MainMenuClosed.png)
+[[figures/MainMenu/MainMenuClosed.png]]
 
 The closed main menu also provides an app bar which floats in front of the cube.
 It can be used to place the main menu at a different location in the room.
