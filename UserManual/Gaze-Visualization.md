@@ -1,6 +1,6 @@
 # Head Gaze and Pointer Visualization
 
-[[figures/Gaze/Gaze.png|width=100px|width=100px|align=center]]
+[[figures/Gaze/Gaze.png|width=100px|width=500px|align=center]]
 
 This feature allows you to show where you are pointing/looking at during a collaborative session in VIAProMa. It is activated automatically when you enter a virtual room through the [Main Menu](https://github.com/rwth-acis/VIAProMa/wiki/Main-Menu). 
 
