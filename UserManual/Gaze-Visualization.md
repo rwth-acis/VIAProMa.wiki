@@ -8,9 +8,11 @@ If you are using a Microsoft HoloLens, the hit position of your head gaze (the d
 
 In addition to your gaze/pointer, your username and device (HoloLens/Vive) are shared so that others in a room know who you are and what you are using. 
 
-Following controls for gaze/pointer sharing are available after you join a room through the [Main Menu](https://github.com/rwth-acis/VIAProMa/wiki/Main-Menu):
+Following controls for gaze/pointer sharing are available after you join a room through the [Main Menu]
+
+[[figures/Gaze/Controls.png|align=center]]
+
+(https://github.com/rwth-acis/VIAProMa/wiki/Main-Menu):
 1. You can enable/disable sharing your gaze/pointer using the "Share/Unshare my gaze" button.
 2. You can switch seeing others' gazes/pointers on/off using the "Enable/Disable sharing" button.
 3. You can change your pointer object using the "Change object" button.
-
-[[figures/Gaze/Controls.png|align=center]]
