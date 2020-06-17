@@ -12,6 +12,6 @@ Following controls for gaze/pointer sharing are available after you join a room 
 
 [[figures/Gaze/Controls.png|align=center]]
 
-1. You can enable/disable sharing your gaze/pointer using the "Share/Unshare my gaze" button.
-2. You can switch seeing others' gazes/pointers on/off using the "Enable/Disable sharing" button.
-3. You can change your pointer object using the "Change object" button.
+1. You can enable/disable sharing your gaze/pointer using the "Share/Unshare my Gaze" button.
+2. You can switch seeing others' gazes/pointers on/off using the "Enable/Disable Gazing" button.
+3. You can change your pointer object using the "Change Object" button.
