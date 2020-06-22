@@ -1,7 +1,19 @@
 1. [Home](https://github.com/rwth-acis/VIAProMa/wiki)
 2. **User Manual**
    1. [Main Menu](https://github.com/rwth-acis/VIAProMa/wiki/Main-Menu)
-   2. [Avatars](https://github.com/rwth-acis/VIAProMa/wiki/Avatars)
-   3. [Connection Lines](https://github.com/rwth-acis/VIAProMa/wiki/Connection-Lines)
-   4. [Gaze Visualization](https://github.com/rwth-acis/VIAProMa/wiki/Gaze-Visualization)
+   2. Network Connection
+   3. Shared Environment
+      1. Room System
+      2. [Avatars](https://github.com/rwth-acis/VIAProMa/wiki/Avatars)
+      3. Chat System
+      4. Voice Chat
+   4. Task Card Import
+   5. Visualizations
+      1. Kanban Board Column
+      2. Progress Bar
+      3. Building Progress Bar
+      4. Competence Display
+   6. Saving and Loading
+   7. [Connection Lines](https://github.com/rwth-acis/VIAProMa/wiki/Connection-Lines)
+   8. [Gaze Visualization](https://github.com/rwth-acis/VIAProMa/wiki/Gaze-Visualization)
 3. **Code Documentation**
