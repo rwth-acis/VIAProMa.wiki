@@ -7,7 +7,7 @@
       2. [Avatars](https://github.com/rwth-acis/VIAProMa/wiki/Avatars)
       3. Chat System
       4. Voice Chat
-   4. Task Card Import
+   4. [Task Card Import](https://github.com/rwth-acis/VIAProMa/wiki/Task-Card-Import)
    5. Visualizations
       1. Kanban Board Column
       2. Progress Bar
