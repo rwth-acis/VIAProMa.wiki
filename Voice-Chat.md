@@ -1,0 +1,2 @@
+# *Voice Chat*
+Another way besides the [Chat](https://github.com/rwth-acis/VIAProMa/wiki/Chat-System) to communicate with users in your room is to use the **Microphone** in the [Main Menu](https://github.com/rwth-acis/VIAProMa/wiki/Main-Menu). When turned on (indicated by a red circle next to the microphone), the recording from your microphone are shared with the other users, establishing a voice chat. It can be turned off by clicking the button a second time.
