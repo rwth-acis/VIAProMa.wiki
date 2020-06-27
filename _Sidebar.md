@@ -13,7 +13,7 @@
       2. Progress Bar
       3. Building Progress Bar
       4. Competence Display
-   6. Saving and Loading
+   6. [Saving and Loading](https://github.com/rwth-acis/VIAProMa/wiki/Saving-and-Loading)
    7. [Connection Lines](https://github.com/rwth-acis/VIAProMa/wiki/Connection-Lines)
    8. [Gaze Visualization](https://github.com/rwth-acis/VIAProMa/wiki/Gaze-Visualization)
 3. **Code Documentation**
