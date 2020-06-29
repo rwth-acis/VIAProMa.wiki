@@ -8,8 +8,8 @@
       3. [Chat System](https://github.com/rwth-acis/VIAProMa/wiki/Chat-System)
       4. [Voice Chat](https://github.com/rwth-acis/VIAProMa/wiki/Voice-Chat)
    4. [Task Card Import](https://github.com/rwth-acis/VIAProMa/wiki/Task-Card-Import)
-   5. Visualizations
-      1. Kanban Board Column
+   5. [Visualizations](https://github.com/rwth-acis/VIAProMa/wiki/Visualizations)
+      1. [Kanban Board Column](https://github.com/rwth-acis/VIAProMa/wiki/Kanban-Board-Column)
       2. Progress Bar
       3. Building Progress Bar
       4. Competence Display
