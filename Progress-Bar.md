@@ -4,6 +4,6 @@ The **Progress Bar** is a [visualization](https://github.com/rwth-acis/VIAProMa/
 
 ![](https://user-images.githubusercontent.com/19326682/86029244-3005b400-ba33-11ea-9eb4-1a243938e1d8.PNG)
 
-To add [task cards](https://github.com/rwth-acis/VIAProMa/wiki/Task-Card-Import) from the RequirementsBazaar or Github to the Kanban Board Column, pull them out of the shelf. Afterwards in the Kanban Board Configuration Menu, that can be reached as described above, select "Edit Visualization content". Then you can select any number of task cards that should be added to the board. By clicking "Done" the task cards are added to the board.
+To add [task cards](https://github.com/rwth-acis/VIAProMa/wiki/Task-Card-Import) from the Requirements Bazaar or Github to the Progress Bar, pull them out of the shelf. Afterwards in the Progress Bar Configuration Menu, that can be reached as described above, select "Edit Visualization content". Then you can select any number of task cards that should be added to the bar. By clicking "Done" the task cards are added to the board.
 
 ![](https://user-images.githubusercontent.com/19326682/86029248-32680e00-ba33-11ea-9d2d-94a151b79026.PNG)
