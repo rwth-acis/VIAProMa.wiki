@@ -2,7 +2,7 @@
 2. **User Manual**
    1. [Main Menu](https://github.com/rwth-acis/VIAProMa/wiki/Main-Menu)
    2. [Network Connection](https://github.com/rwth-acis/VIAProMa/wiki/Network-Connection)
-   3. Shared Environment
+   3. [Shared Environment](https://github.com/rwth-acis/VIAProMa/wiki/Shared-Environment)
       1. [Room System](https://github.com/rwth-acis/VIAProMa/wiki/Room-System)
       2. [Avatars](https://github.com/rwth-acis/VIAProMa/wiki/Avatars)
       3. [Chat System](https://github.com/rwth-acis/VIAProMa/wiki/Chat-System)
