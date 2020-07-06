@@ -9,5 +9,5 @@ After clicking at "Edit Visualization Content", individual issue cards can be se
 
 The competence display visualization consists of bars whose size depends on the number and the type of contributions made by the corresponding users--realizing and developing issues has a higher rank than creating or commenting issues.
 
-[[figures/Contributions/Size.png|width=265px]]
+[[figures/Contributions/Size.png|width=263px]]
 [[figures/Contributions/Size2.png|width=240px]]
