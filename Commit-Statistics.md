@@ -1,0 +1,1 @@
+The **Commit Statistics** is a [visualization](https://github.com/rwth-acis/VIAProMa/wiki/Visualizations) object that can be used to illustrate and compare individual contributions to the project. It can be retrieved from the visualization shelf, which can be opened from the [Main Menu](https://github.com/rwth-acis/VIAProMa/wiki/Main-Menu).
