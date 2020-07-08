@@ -3,6 +3,6 @@ The **Commit Statistics** is a [visualization](https://github.com/rwth-acis/VIAP
 ![CS](https://user-images.githubusercontent.com/19326682/86940942-a5fcd000-c143-11ea-8c7a-d201fabfe2cd.PNG)
 ![CSSettings](https://user-images.githubusercontent.com/19326682/86940961-a8f7c080-c143-11ea-928f-e35585479912.PNG)
 
-After confirming your chosen repository, a 3-dimensional bar graph illustrating the number of commits in correlation with the weekday and time of day will be generated. 
+After confirming your chosen repository, a 3-dimensional bar graph will be generated, which displays the number of commits made in the project depending on time of day as well as day of the week.
 
 ![CSIssues](https://user-images.githubusercontent.com/19326682/86940954-a7c69380-c143-11ea-8c13-108d310e63f9.PNG)
