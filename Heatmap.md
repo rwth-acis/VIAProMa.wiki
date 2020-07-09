@@ -1,0 +1,7 @@
+The **Heatmap** is a representation of where users moved in the form of a diagram in which data values are represented as colours, heights or sizes. Red, bigger heights and sizes stand for high-traffic areas, while blue, smaller heights and sizes stand for low-traffic areas.
+
+![](https://cdn.discordapp.com/attachments/714412117595521036/730723480710021160/unknown.png)
+
+To activate the **Heatmap** you have to first join a room and then go to the [Main Menu](https://github.com/rwth-acis/VIAProMa/wiki/Main-Menu) under **Visualizations** and then press **Load Heatmap**, if the button is greyed out you haven't joined a room yet.
+
+![](https://media.discordapp.net/attachments/714412117595521036/730722663902871592/unknown.png)
