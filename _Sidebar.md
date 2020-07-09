@@ -15,6 +15,7 @@
       4. [Competence Display](https://github.com/rwth-acis/VIAProMa/wiki/Competence-Display)
       5. [Commit Statistics](https://github.com/rwth-acis/VIAProMa/wiki/Commit-Statistics)
       6. [Heatmap](https://github.com/rwth-acis/VIAProMa/wiki/Heatmap)
+          1. [Heatmap Visualization](https://github.com/rwth-acis/VIAProMa/wiki/Heatmap-visualization)
    6. [Saving and Loading](https://github.com/rwth-acis/VIAProMa/wiki/Saving-and-Loading)
    7. [Connection Lines](https://github.com/rwth-acis/VIAProMa/wiki/Connection-Lines)
    8. [Gaze Visualization](https://github.com/rwth-acis/VIAProMa/wiki/Gaze-Visualization)
