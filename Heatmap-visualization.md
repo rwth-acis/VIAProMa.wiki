@@ -1,5 +1,3 @@
-# Heatmap Visualizer (Script)
-
 The visualisation is easily changeable with the **HeatmapVisualizer**.
 
 ![](https://cdn.discordapp.com/attachments/714412117595521036/730729056491798619/unknown.png)
