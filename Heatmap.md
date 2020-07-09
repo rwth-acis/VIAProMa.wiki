@@ -1,4 +1,4 @@
-The **Heatmap** is a representation of where users moved in the form of a diagram in which data values are represented as colours, heights or sizes. Red, bigger heights and sizes stand for high-traffic areas, while blue, smaller heights and sizes stand for low-traffic areas.
+The **Heatmap** is a representation of where users moved in the form of a diagram in which data values are represented as colours, heights or sizes. Red, bigger heights and sizes represent high-traffic areas, while blue, smaller heights and sizes represent low-traffic areas. The data is managed by the [Heatmap Data Management](https://github.com/rwth-acis/VIAProMa/wiki/Heatmap-Data-Management) and the visualization is done via the [Heatmap Visualizer](https://github.com/rwth-acis/VIAProMa/wiki/Heatmap-visualization). 
 
 ![](https://cdn.discordapp.com/attachments/714412117595521036/730723480710021160/unknown.png)
 
