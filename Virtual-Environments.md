@@ -8,3 +8,5 @@
 
 **Overview:**
 * **virtualEnvironments** - This branch contains the current and latest version of the Virtual Environments Feature. It is scheduled to be merged into the master branch.
+
+To find out how you can contribute to this feature, read the [Adding Virtual Environments](https://github.com/rwth-acis/VIAProMa/wiki/Adding-Virtual-Environments) chapter.
