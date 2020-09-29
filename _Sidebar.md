@@ -20,4 +20,5 @@
    6. [Saving and Loading](https://github.com/rwth-acis/VIAProMa/wiki/Saving-and-Loading)
    7. [Connection Lines](https://github.com/rwth-acis/VIAProMa/wiki/Connection-Lines)
    8. [Gaze Visualization](https://github.com/rwth-acis/VIAProMa/wiki/Gaze-Visualization)
+   9. [Virtual Environments](https://github.com/rwth-acis/VIAProMa/wiki/Virtual-Environments)
 3. **Code Documentation**
