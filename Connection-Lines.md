@@ -2,7 +2,7 @@
 
 ![](https://user-images.githubusercontent.com/19326682/84885803-d47f1200-b093-11ea-97c7-3fee9fbb7f64.png)
 
-Connection Lines a feature for the VIAProMa project by Julian Staab, Emilie Hastrup-Kiil and Miriam Kempter supervised by Ralf Klamma and Benedikt Hensen.
+Connection Lines is a feature for the VIAProMa project by Julian Staab, Emilie Hastrup-Kiil and Miriam Kempter supervised by Ralf Klamma and Benedikt Hensen.
 
 **Description:** A tool with which it is possible to connect 3D objects like issues and visualizations using lines. These are customisable in size or color and the feature is integrated into the ViaProMa project. The main purpose of this feature is the visualization of the dependencies and connections in project development applications.
 
