@@ -13,3 +13,7 @@ The user interface of note objects can be hidden for clarity. This can be done b
 ### Edit Notes
 To change text in notes, the *Edit* button must be pressed. The content of the notes can then be freely changed via the virtual keyboard that appears.
 If you want to clear the entire content of a note, press the *Clear* button.
+
+### Notes and Multiple Users
+Notes can be processed with the Save/Load - system. In order for notes to persist over a user's login time, a save and a load must be performed initially.
+It should be mentioned that notes can only be changed by the user who created them in text or position. **Notes are thus always private!**
