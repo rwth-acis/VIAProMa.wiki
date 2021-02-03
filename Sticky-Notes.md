@@ -1,6 +1,6 @@
-# Notes
+# Sticky Notes
 
-In order to visualize text in three-dimensional space, **notes** can be used. These objects can display any text and can be moved freely in the room. 
+In order to visualize text in three-dimensional space, **sticky notes** can be used. These objects can display any text and can be moved freely in the room. 
 ### Create Notes
 To create a new note, press the *Make Note* button in the main menu under the Visualisations tab. The newly created note then initially contains a sample text. 
 
