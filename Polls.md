@@ -1,7 +1,7 @@
 Polls
 =====
 
-**Polls** are a way to quickly gather insights from the people in a meeting. Polls can be started when in a room. To begin a poll, it is retrieved via a button in the Main Menu, the question and possible answers are entered, and options are selected. Once everyone has answered (or the poll was forcible ended by the creator), the results are shown in the form of a barchart nearby.
+**Polls** are a way to quickly gather insights from the people in a meeting. Polls can be started when in a room. To begin a poll, it is retrieved via a button in the Main Menu, the question and possible answers are entered, and options are selected. Once everyone has answered (or the poll was forcible ended by the creator), the results are shown in the form of a bar chart nearby.
 
 Starting a Poll
 --
