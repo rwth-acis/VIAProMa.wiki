@@ -20,7 +20,7 @@ If you want to clear the entire content of a note, press the *Clear* button.
 The user interface of note objects can be hidden for clarity. This can be done by pressing the *Pin* button. The user interface can then be shown again by simply pressing the *Unpin* button.
 
 ### Change the Colour of a Note
-Notes can be given a specific colour for ease of reference. If a note is pinned, this colour is displayed as a filled circle at the top left of the note.To change the colour, press the *Cycle color* button when the note is not pinned. In unpinned state, the current selection is indicated by the colour of the separator bar.
+Notes can be given a specific colour for ease of reference. If a note is pinned, this colour is displayed as a filled circle at the top left of the note. To change the colour, press the *Cycle color* button when the note is not pinned. In unpinned state, the current selection is indicated by the colour of the separator bar.
 
 ### Notes and Multiple Users
 Notes can be processed with the Save/Load - system. In order for notes to persist over a user's login time, a save and a load must be performed initially.
