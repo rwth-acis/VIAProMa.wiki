@@ -18,6 +18,7 @@
           1. [Heatmap Visualizer](https://github.com/rwth-acis/VIAProMa/wiki/Heatmap-Visualizer)
           2. [Heatmap Data Management](https://github.com/rwth-acis/VIAProMa/wiki/Heatmap-Data-Management)
       7. [Sticky Notes](https://github.com/rwth-acis/VIAProMa/wiki/Sticky-Notes)
+      8. [Polls](https://github.com/rwth-acis/VIAProMa/wiki/Polls)
    6. [Saving and Loading](https://github.com/rwth-acis/VIAProMa/wiki/Saving-and-Loading)
    7. [Connection Lines](https://github.com/rwth-acis/VIAProMa/wiki/Connection-Lines)
    8. [Gaze Visualization](https://github.com/rwth-acis/VIAProMa/wiki/Gaze-Visualization)
