@@ -24,5 +24,6 @@
    8. [Gaze Visualization](https://github.com/rwth-acis/VIAProMa/wiki/Gaze-Visualization)
    9. [Virtual Environments](https://github.com/rwth-acis/VIAProMa/wiki/Virtual-Environments)
    10. [RequirementsBazaar Login & Editing](https://github.com/rwth-acis/VIAProMa/wiki/RequirementsBazaar-Login-&-Editing)
+   11. [GitHub Login & Editing](https://github.com/rwth-acis/VIAProMa/wiki/Github-Login-&-Editing)
 3. **Code Documentation**
    1. [Adding Virtual Environments](https://github.com/rwth-acis/VIAProMa/wiki/Adding-Virtual-Environments)
