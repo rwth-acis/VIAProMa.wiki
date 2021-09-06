@@ -1,32 +1,32 @@
 # Menu Placement System
 
-The menu placement system updates the position, rotation, and scale continuously to ensure that the menus are always within your reach. It places the menus based on the spatial mapping and your position. For example, it can prevent the menus from being initialized behind the wall if you are standing in front of it.
+This page is for developers who want to use this system in their applications. If you are a user, you only need to read [the user manual to this system](https://github.com/rwth-acis/VIAProMa/wiki/Menu-Placement-System#menu-placement-system). However, if you are a developer, it is recommended to read both pages. The functionalities of this system will **not** be introduced on this page.
 
-This page is for developers who want to use this system in their applications. If you are a user, you only need to read [the user manual to this system](https://github.com/rwth-acis/VIAProMa/wiki/Menu-Placement-System#menu-placement-system). However, if you are a developer, it is recommanded to read both pages. The functionalities of this system will **not** be introduced on this page.
+The menu placement system updates the position, rotation, and scale continuously to ensure that the menus are always within your reach. It places the menus based on the spatial mapping and your position. For example, it can prevent the menus from being initialized behind the wall if you are standing in front of it.
 
 ## Set the Environment
 
-The system is implemented using the [_Service Core_](https://rwth-acis.github.io/i5-Toolkit-for-Unity/1.6.4/manual/Service-Core.html). To use this system, first you need to create a scriptable object _Menu Placement Service_, which can be directly created in the asset menu under "Scriptable Objects". Then you need an empty object in the scene with the _MenuPlacementServiceBootstrapper_ script and add the _Menu Placement System_ to it. You can find the already created objects in the _MenuPlacement_ folder. Moreover, there is also a demo scene in this folder.
+The system is implemented using the [_Service Core_](https://rwth-acis.github.io/i5-Toolkit-for-Unity/1.6.4/manual/Service-Core.html). To use this system, first, you need to create a scriptable object _Menu Placement Service_, which can be directly created in the asset menu under "Scriptable Objects". Then you need an empty object in the scene with the _MenuPlacementServiceBootstrapper_ script and add the _Menu Placement System_ to it. You can find the already created objects in the _MenuPlacement_ folder. Moreover, there is also a demo scene in this folder.
 
 ### Set the Menu Placement Service 
 
-The system consists of two components, the _MenuPlacementService_ and _MenuHandler_. After creating the _MenuPlacementService_, you need to add all your menus to the system in the inspector, including floating variants and compact variants. If you don't want a certain variant of a menu, you can just leave it "None". In this case, please make the menu to a "floating" variant. Below you can find an example of the inspector view.
+The system consists of two components, the _MenuPlacementService_ and _MenuHandler_. After creating the _MenuPlacementService_, you need to add all your menus to the system in the inspector, including floating variants and compact variants. If you don't want a certain variant of a menu, you can just leave it "None". In this case, please make the menu a "floating" variant. Below you can find an example of the inspector view.
 
-[[UserManual/figures/MenuPlacementSystem/MenuPlacementSystemInspector.jpg]]
+[[UserManual/figures/MenuPlacementSystem/MenuPlacementServiceInspector.jpg]]
 
 ### Set the Menu Handler
 
-After adding the menus, you need to add the _MenuHandler_ script to all menus you added to the service. You should also set the properties correctly, especially the _Menu Variant Type_, _Compact_, and the _MenuID_. The _MenuID_ should be identical for each menu. The _MenuPlacementService_ will check these properties at the start. Below you can find an example of the inspector view. For detailed description to the properties, please read the tooltips in the inspector.
+After adding the menus, you need to add the _MenuHandler_ script to all menus you added to the service. You should also set the properties correctly, especially the _Menu Variant Type_, _Compact_, and the _MenuID_. The _MenuID_ should be identical for each menu. The _MenuPlacementService_ will check these properties at the start. Below you can find an example of the inspector view. For a detailed description of the properties, please read the tooltips in the inspector.
 
 [[UserManual/figures/MenuPlacementSystem/MenuHandlerInspector.jpg]]
 
 ## Change the User Interface Components
 
-If you want to enable the app bar, it is recommanded to add a BoxCollider to your menu manually because the automatic calculation can be very imprecise. If you want to add more functionalities, it is recommanded to add an additional script for them or edit the _MPAppBarController_ script. You can also change the _Suggestion Panel_ and _System Control Panel_.
+If you want to enable the app bar, it is recommended to add a BoxCollider to your menu manually because the automatic calculation can be very imprecise. If you want to add more functionalities, it is recommended to add an additional script for them or edit the _MPAppBarController_ script. You can also change the _Suggestion Panel_ and _System Control Panel_.
 
 ## To Your Own Scripts for Menu Functionalities
 
-Generally, you need to write a script that realizes the functionalities of your menu. To initialize it correctly, you need to inherit the _MenuBase_ abstract class and override the _Initialize()_ and _OnClose()_ methods. For example, you can set the "target object" directly using the _TargetObject_ of the _MenuHandler_. Since the menus are stored in the [_Object Pool_](https://rwth-acis.github.io/i5-Toolkit-for-Unity/1.6.4/manual/Object-Pool.html), it is recommanded to restore the menus to a proper state in the _OnClose()_ method, e.g. the state before _Initialize()_.
+Generally, you need to write a script that realizes the functionalities of your menu. To initialize it correctly, you need to inherit the _MenuBase_ abstract class and override the _Initialize()_ and _OnClose()_ methods. For example, you can set the "target object" directly using the _TargetObject_ of the _MenuHandler_. Since the menus are stored in the [_Object Pool_](https://rwth-acis.github.io/i5-Toolkit-for-Unity/1.6.4/manual/Object-Pool.html), it is recommended to restore the menus to a proper state in the _OnClose()_ method, e.g. the state before _Initialize()_.
 
 
 
