@@ -27,5 +27,7 @@
    10. [RequirementsBazaar Login & Editing](https://github.com/rwth-acis/VIAProMa/wiki/RequirementsBazaar-Login-&-Editing)
    11. [GitHub Login & Editing](https://github.com/rwth-acis/VIAProMa/wiki/Github-Login-&-Editing)
    12. [Mockup-Editor](https://github.com/rwth-acis/VIAProMa/wiki/Mockup-Editor)
+   13. [Menu Placement System](https://github.com/rwth-acis/VIAProMa/wiki/Menu-Placement-System)
+
 3. **Code Documentation**
    1. [Adding Virtual Environments](https://github.com/rwth-acis/VIAProMa/wiki/Adding-Virtual-Environments)
