@@ -1,4 +1,7 @@
 # Menu Placement System
+
+This is the user guide to the system. If you are a developer and want to use this system in your application, please also read [the development guide to this system](https://github.com/rwth-acis/VIAProMa/wiki/Menu-Placement-System-Development-Guide).
+
 The menu placement system updates the position, rotation, and scale continuously to ensure that the menus are always within your reach.
 It places the menus based on the spatial mapping and your position.
 For example, it can prevent the menus from being initialized behind the wall if you are standing in front of it.
