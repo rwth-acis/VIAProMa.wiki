@@ -28,15 +28,15 @@ The script is located at `Assets/GuidedTour/Scripts/TourTasks/InteractableTourTa
 
 To set up the task, create an empty GameObject and add this script as a component.
 In the inspector you will then see the following settings:
-`Id`
-`Interactable`
-`Highlighter`
-`Is Highlighter Needed`
-`Arrow Position`
-`Indicator Offset`
-`Input Blocker Prefab`
-`Is Input Blocker Needed`
-`Input Blocker Offset`
-`Input Blocker Scale`
+- `Id`
+- `Interactable`
+- `Highlighter`
+- `Is Highlighter Needed`
+- `Arrow Position`
+- `Indicator Offset`
+- `Input Blocker Prefab`
+- `Is Input Blocker Needed`
+- `Input Blocker Offset`
+- `Input Blocker Scale`
 
 ## KeyboardTourTask.cs
