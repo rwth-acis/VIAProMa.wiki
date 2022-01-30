@@ -33,7 +33,7 @@ In the inspector you will be able to change the following settings:
 - `Interactable` **-required-** Drag and drop the button-GameObject, that has an `Interactable` component, into this field. 
 - `Highlighter` Use our `GT_HighlighterPrefab` or specify your own highlighter, that points towards the button.
 - `Is Highlighter Needed` You can enable or disable the highlighter for each task individually.
-- `Arrow Position` Here you can set from which side the arrow should point towards the button
+- `Arrow Position` Here you can set, from which side the arrow should point towards the button
 - `Indicator Offset` If want to increase or decrease the distance between the arrow and the button.
 - `Input Blocker Prefab` Use our `GT_InputBlockerPrefab` or specify your own GameObject that blocks buttons from being pressed.
 - `Is Input Blocker Needed` You can enable or disable the Input-Blocker for each task individually.
