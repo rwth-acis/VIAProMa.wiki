@@ -27,9 +27,9 @@ This task requires the user to interact with the scene by pressing a button.
 The script is located at `Assets/GuidedTour/Scripts/TourTasks/InteractableTourTask.cs`.
 
 To set up the task, create an empty GameObject and add this script as a component.
-In the inspector you will then see the following settings:
-- `Id`
-- `Interactable`
+In the inspector you will be able to change the following settings of which the **bold** ones are required:
+- `**Id**` Add the Id, you specified for this task in the `GuidedTour.json` file. 
+- `**Interactable**` 
 - `Highlighter`
 - `Is Highlighter Needed`
 - `Arrow Position`
