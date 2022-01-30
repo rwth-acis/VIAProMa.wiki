@@ -20,7 +20,6 @@ The entries listed in the `GuidedTour.json` must all be listed for each supporte
 # Creating new Tasks
 
 
-
 ## InteractableTourTask.cs
 
 This task requires the user to interact with the scene by pressing a button.
