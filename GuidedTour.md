@@ -15,4 +15,28 @@ Every task contains the following attributes
 The langugae file is located at `Assets/GuidedTour/Configuration/Languages.json`. It contains a `defaultLanguage` and an array of `entries`. Each entry has a `name` which follows the syntax `identifier:language` and a translation attribute which is the string for this identifier and language.
 
 
+
+
 # Creating new Tasks
+
+TODO ___________  Hinzufügen wie man einen Task in den config files erstellt.
+
+## InteractableTourTask.cs
+
+This task requires the user to interact with the scene by pressing a button.
+The script is located at `Assets/GuidedTour/Scripts/TourTasks/InteractableTourTask.cs`.
+
+To set up the task, create an empty GameObject and add this script as a component.
+In the inspector you will then see the following settings:
+`Id`
+`Interactable`
+`Highlighter`
+`Is Highlighter Needed`
+`Arrow Position`
+`Indicator Offset`
+`Input Blocker Prefab`
+`Is Input Blocker Needed`
+`Input Blocker Offset`
+`Input Blocker Scale`
+
+## KeyboardTourTask.cs
