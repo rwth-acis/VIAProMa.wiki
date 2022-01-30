@@ -27,6 +27,7 @@ This task requires the user to interact with the scene by pressing a button.
 The script is located at `Assets/GuidedTour/Scripts/TourTasks/InteractableTourTask.cs`.
 
 To set up the task, create an empty GameObject and add this script as a component.
+If the desired button will only be loaded into the scene at runtime via a prefab, then go to it's prefab, and create the GameObject there.
 In the inspector you will be able to change the following settings:
 - `Id` **-required-** Add the Id, you specified for this task in the `GuidedTour.json` file. 
 - `Interactable` **-required-** Drag and drop the button-GameObject, that has an `Interactable` component inside this field. 
