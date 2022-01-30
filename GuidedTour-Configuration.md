@@ -35,7 +35,7 @@ In the inspector you will be able to change the following settings:
 - `Is Highlighter Needed` You can enable or disable the highlighter for each task individually.
 - `Arrow Position` Here you can set, from which side the arrow should point towards the button
 - `Indicator Offset` If want to increase or decrease the distance between the arrow and the button.
-- `Input Blocker Prefab` Use our `GT_InputBlockerPrefab` or specify your own GameObject that blocks buttons from being pressed.
+- `Input Blocker Prefab` Use our `InputBlocker` prefab or specify your own GameObject that blocks buttons from being pressed.
 - `Is Input Blocker Needed` You can enable or disable the Input-Blocker for each task individually.
 - `Input Blocker Offset` If want to change the position of the cube.
 - `Input Blocker Scale` If want to change the size of the cube.
