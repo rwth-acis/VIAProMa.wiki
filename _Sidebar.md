@@ -32,3 +32,4 @@
 3. **Code Documentation**
    1. [Adding Virtual Environments](https://github.com/rwth-acis/VIAProMa/wiki/Adding-Virtual-Environments)
    2. [Menu Placement System Development Guide](https://github.com/rwth-acis/VIAProMa/wiki/Menu-Placement-System-Development-Guide)
+   3. [GuidedTour Configuration](https://github.com/rwth-acis/VIAProMa/wiki/GuidedTour-Configuration)
