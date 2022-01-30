@@ -18,7 +18,7 @@ The entries listed in the `GuidedTour.json` must all be listed for each supporte
 
 
 # Creating new Tasks
-
+How you create Tasks depends on the type of Task.
 
 ## InteractableTourTask.cs
 
