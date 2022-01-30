@@ -28,8 +28,8 @@ The script is located at `Assets/GuidedTour/Scripts/TourTasks/InteractableTourTa
 
 To set up the task, create an empty GameObject and add this script as a component.
 In the inspector you will be able to change the following settings:
-- `Id` -required- Add the Id, you specified for this task in the `GuidedTour.json` file. 
-- `Interactable` -required- Drag and drop the button-GameObject, that has an `Interactable` component inside this field. 
+- `Id` **-required-** Add the Id, you specified for this task in the `GuidedTour.json` file. 
+- `Interactable` **-required-** Drag and drop the button-GameObject, that has an `Interactable` component inside this field. 
 - `Highlighter` Use our `GT_HighlighterPrefab` or specify your own highlighter, that points towards the button.
 - `Is Highlighter Needed` You can enable or disable the highlighter for each task individually.
 - `Arrow Position` Here you can set from which side the arrow should point towards the button
