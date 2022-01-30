@@ -28,6 +28,7 @@
    11. [GitHub Login & Editing](https://github.com/rwth-acis/VIAProMa/wiki/Github-Login-&-Editing)
    12. [Mockup-Editor](https://github.com/rwth-acis/VIAProMa/wiki/Mockup-Editor)
    13. [Menu Placement System](https://github.com/rwth-acis/VIAProMa/wiki/Menu-Placement-System)
+   14. [GuidedTour](https://github.com/rwth-acis/VIAProMa/wiki/GuidedTour)
 
 3. **Code Documentation**
    1. [Adding Virtual Environments](https://github.com/rwth-acis/VIAProMa/wiki/Adding-Virtual-Environments)
