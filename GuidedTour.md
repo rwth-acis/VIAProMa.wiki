@@ -48,6 +48,6 @@ The script is located at `Assets/GuidedTour/Scripts/TourTasks/InteractableTourTa
 To set up the task, create an empty GameObject and add this script as a component.
 If the desired InputField will only be loaded into the scene at runtime via a prefab, then go to it's prefab, and create the GameObject there.
 In the inspector you will be able to change the following settings:
-- `Id` **-required- ** Add the Id, you specified for this task in the `GuidedTour.json` file. 
+- `Id` **-required-** Add the Id, you specified for this task in the `GuidedTour.json` file. 
 - `Input Field` **-required-** Drag and drop the InputField-GameObject, that has an `Input Field (Script)` component, into this field. 
 - `Target String` **-required-** Specify, which string you would like the user to type with the keyboard.
