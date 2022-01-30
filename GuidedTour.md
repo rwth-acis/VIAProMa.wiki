@@ -13,3 +13,6 @@ Every task contains the following attributes
 ## Languages.json
 
 The langugae file is located at `Assets/GuidedTour/Configuration/Languages.json`. It contains a `defaultLanguage` and an array of `entries`. Each entry has a `name` which follows the syntax `identifier:language` and a translation attribute which is the string for this identifier and language.
+
+
+# Creating new Tasks
