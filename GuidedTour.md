@@ -43,7 +43,7 @@ In the inspector you will be able to change the following settings:
 ## KeyboardTourTask.cs
 
 This task requires the user to interact with the scene by typing a word into an InputField via a Keyboard.
-The script is located at `Assets/GuidedTour/Scripts/TourTasks/InteractableTourTask.cs`.
+The script is located at `Assets/GuidedTour/Scripts/TourTasks/KeyboardTourTask.cs`.
 
 To set up the task, create an empty GameObject and add this script as a component.
 If the desired InputField will only be loaded into the scene at runtime via a prefab, then go to it's prefab, and create the GameObject there.
