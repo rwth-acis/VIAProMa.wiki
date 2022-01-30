@@ -12,14 +12,14 @@ Every task contains the following attributes
 
 ## Languages.json
 
-The langugae file is located at `Assets/GuidedTour/Configuration/Languages.json`. It contains a `defaultLanguage` and an array of `entries`. Each entry has a `name` which follows the syntax `identifier:language` and a translation attribute which is the string for this identifier and language.
-
+The language file is located at `Assets/GuidedTour/Configuration/Languages.json`. It contains a `defaultLanguage` and an array of `entries`. Each entry has a `name` which follows the syntax `identifier:language` and a translation attribute which is the string for this identifier and language.
+The entries listed in the `GuidedTour.json` must all be listed for each supported language and have their `name` and `description` Attributes set.
 
 
 
 # Creating new Tasks
 
-TODO ___________  Hinzufügen wie man einen Task in den config files erstellt.
+
 
 ## InteractableTourTask.cs
 
