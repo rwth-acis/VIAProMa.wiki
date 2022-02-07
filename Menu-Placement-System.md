@@ -44,9 +44,9 @@ Depending on menus and their target objects, the manipulation offsets of object 
 [[/UserManual/figures/MenuPlacementSystem/ExpandedAppBar.jpg]]
 
 ## Advanced Options
-
+[[UserManual/figures/MenuPlacementSystem/AdvancedOptionPanel.jpg]]
 ### Adding Runtime Menus
 You might be able to add some objects in the application as runtime menus. The exact settings depend on the developers. With this functionality, you can add selectable objects to the system and let them behave like menus. To use this system, you should first set properties on a configure panel and then select objects accordingly. The message shown on the panel will guide you through the process. Depending on applications, this functionality might be disabled by the developers.
-
+[[UserManual/figures/MenuPlacementSystem/MenuConfigurePanel.jpg]]
 ### Saving and Loading of the offsets.
 This system also allows you to save the offsets generated after manipulation and load them on the next start so that you don't need to adjust menus every time to make them suitable for you. To use this functionality, you just need to click on the _Save Offsets_ button on the advanced option panel to save them and click on the _Load Offsets_ button to load them on the next start. Note that the retrieve buffers will not be saved, so you need to click on the _Reset Offsets_ button to delete the offsets. Note that only the "one to all" and main menu offsets can be saved.
