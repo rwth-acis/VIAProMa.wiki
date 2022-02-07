@@ -44,6 +44,7 @@ Depending on menus and their target objects, the manipulation offsets of object 
 [[/UserManual/figures/MenuPlacementSystem/ExpandedAppBar.jpg]]
 
 ## Advanced Options
+The system provides some advanced options which you can find in the advanced option panel by clicking on the "Advanced Options" button on the menu control panel. It is a scrollable panel so you might need to scroll to get all functionalities.
 [[UserManual/figures/MenuPlacementSystem/AdvancedOptionPanel.jpg]]
 ### Adding Runtime Menus
 You might be able to add some objects in the application as runtime menus. The exact settings depend on the developers. With this functionality, you can add selectable objects to the system and let them behave like menus. To use this system, you should first set properties on a configure panel and then select objects accordingly. The message shown on the panel will guide you through the process. Depending on applications, this functionality might be disabled by the developers.
