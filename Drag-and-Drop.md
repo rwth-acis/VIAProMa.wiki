@@ -4,3 +4,5 @@
 To prevent adding Issues by accident the Drop is blocked if you move the Card too fast.
 Issues are highlighted if they are ready to be added and therefore droped. 
 Visualizations are highlighted if they overlap or are close to each other, so it is always clear where the Issue will land.
+
+![](https://media.giphy.com/media/mkYbXck2iaD11pKU2q/giphy.gif)
