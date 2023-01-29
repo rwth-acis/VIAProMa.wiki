@@ -34,11 +34,12 @@ For example, on the right-hand side, you can see a Session Browser where the fil
 <img src="https://user-images.githubusercontent.com/34074975/215349869-88a4444f-9329-4730-8953-06bd71575416.png" width="36%">
 
 ## Error Handling
-- When an erroneous (but correctly formatted) URL is given, the Search Browser will show an error notice.
-- For some **.glb** files, the import module that we use is not able to import these. When this happens, you will see an error item in your Search Browser and, since the file still got downloaded, also an error item in the Harddrive Browser that you can delete.
+- *Download Error*: When a correctly formatted URL is given, but the download fails, the Search Browser will show an error notice.
+- *Import Error*: For some **.glb** files, the import module that we use is not able to import these. When this happens, you will see an error item in your Search Browser and, since the file still got downloaded, also an error item in the Harddrive Browser that you can delete.
 
 ## Known Issues
 - When you enter a room where someone already spawned multiple models, that you do not have saved on your hard drive, there may occur problems when your client tries to download multiple files at once. There are however ways to prevent this from occurring:
     - Try to communicate with other users which models they are using, to download them beforehand in a private room.
-    - Only download new models when everyone who wants to enter the room is in the room.
+    - Only download new models when everyone who wants to enter the room has already joined the room.
+- We encountered an error with the Save system in VIAProMa, when we were trying to save, because the `saveData` directory did not initially exist in the `Backend` directory. We fixed this by creating this directory.
 
