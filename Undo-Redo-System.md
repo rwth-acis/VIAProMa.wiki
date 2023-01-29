@@ -8,7 +8,7 @@ The **Undo-Redo-System** is a tool that can be used to undo and redo various act
 * Deleting [Visualizations](https://github.com/rwth-acis/VIAProMa/wiki/Visualizations) and shelfes
 
 
-The system can be extended by implemeting a command for any function of the project.
+The system can be extended by implemeting a command for any function of the project (for developers).
 
 The Undo-Redo-Menu can be accessed in the [Main Menu](https://github.com/rwth-acis/VIAProMa/wiki/Main-Menu).
 
