@@ -30,6 +30,7 @@
    13. [Menu Placement System](https://github.com/rwth-acis/VIAProMa/wiki/Menu-Placement-System)
    14. [GuidedTour](https://github.com/rwth-acis/VIAProMa/wiki/GuidedTour)
    15. [Invite Links](https://github.com/rwth-acis/VIAProMa/wiki/Invite-Links)
+   16. [3D Model Import](https://github.com/rwth-acis/VIAProMa/wiki/3D-Model-Import)
 
 3. **Code Documentation**
    1. [Adding Virtual Environments](https://github.com/rwth-acis/VIAProMa/wiki/Adding-Virtual-Environments)
