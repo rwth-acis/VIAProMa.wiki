@@ -17,7 +17,7 @@ In the Search Tab, it is possible to either enter a URL that directly leads to a
 <img src="https://user-images.githubusercontent.com/34074975/215338963-fc2612e1-8176-4422-95ab-eebe89876dbf.png" width="40%">
 
 When entering a URL, the file is directly downloaded and by clicking *Import* it is spawned into the scene, where it now can be freely moved.<br>
-*Note: In order for URLs to be recognized, they must begin with **http://** or **https://** and must end with **.glb**. It is not possible to download any other 3D model files other than **.glb** files. Luckily, Sketchfab has a **.glb** file for every model on their website.*
+***Note:** In order for URLs to be recognized, they must begin with **http://** or **https://** and must end with **.glb**. It is not possible to download any other 3D model files other than **.glb** files. Luckily, Sketchfab has a **.glb** file for every model on their website.*
 
 Entering anything else results in a search query being executed, that shows up to four search results at once. By tapping the *Up* and *Down* buttons on the right-hand side, you can scroll through the results one by one. By tapping the *Download* button on a search result, the model will be downloaded. After the download is done, you will see a button to import the model.
 
@@ -34,9 +34,11 @@ For example, on the right-hand side, you can see a Session Browser where the fil
 <img src="https://user-images.githubusercontent.com/34074975/215349869-88a4444f-9329-4730-8953-06bd71575416.png" width="36%">
 
 ## Error Handling
-- When an erroneous URL is given, the Search Browser will show an error notice.
-- For some .glb files, the import module that we use is not able to import these. When this happens, you will see an error item in your Harddrive Browser that you can delete.
+- When an erroneous (but correctly formatted) URL is given, the Search Browser will show an error notice.
+- For some **.glb** files, the import module that we use is not able to import these. When this happens, you will see an error item in your Search Browser and, since the file still got downloaded, also an error item in the Harddrive Browser that you can delete.
 
 ## Known Issues
-- 
+- When you enter a room where someone already spawned multiple models, that you do not have saved on your hard drive, there may occur problems when your client tries to download multiple files at once. There are however ways to prevent this from occurring:
+    - Try to communicate with other users which models they are using, to download them beforehand in a private room.
+    - Only download new models when everyone who wants to enter the room is in the room.
 
