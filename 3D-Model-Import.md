@@ -13,22 +13,30 @@ Open the Model Browser by tapping the *Import Model* Button in the Main Menu aft
 
 In the Search Tab, it is possible to either enter a URL that directly leads to a **.glb** file located on some server or enter a search term that is then looked up on the 3D asset platform [Sketchfab](https://sketchfab.com/).
 
-<img src="https://user-images.githubusercontent.com/34074975/215338900-bb26a8de-5f1c-4a87-b17d-84203736ef04.png" width="30%">
-<img src="https://user-images.githubusercontent.com/34074975/215338963-fc2612e1-8176-4422-95ab-eebe89876dbf.png" width="30%">
+<img src="https://user-images.githubusercontent.com/34074975/215338900-bb26a8de-5f1c-4a87-b17d-84203736ef04.png" width="40%">
+<img src="https://user-images.githubusercontent.com/34074975/215338963-fc2612e1-8176-4422-95ab-eebe89876dbf.png" width="40%">
 
 When entering a URL, the file is directly downloaded and by clicking *Import* it is spawned into the scene, where it now can be freely moved.<br>
-*Note: In order for URLs to be recognized, they must begin with **http://** or **https://** and must end with **.glb**.*
+*Note: In order for URLs to be recognized, they must begin with **http://** or **https://** and must end with **.glb**. It is not possible to download any other 3D model files other than **.glb** files. Luckily, Sketchfab has a **.glb** file for every model on their website.*
 
 Entering anything else results in a search query being executed, that shows up to four search results at once. By tapping the *Up* and *Down* buttons on the right-hand side, you can scroll through the results one by one. By tapping the *Download* button on a search result, the model will be downloaded. After the download is done, you will see a button to import the model.
 
 ### The Session Tab
 Inside the Session Tab, you will see all model instances that are currently spawned into the scene. The Session Tab is also synchronized in multiplayer mode, so - as expected - you are able to see the objects everyone else spawned in this room. Additionally, you can highlight models to see which menu entry belongs to which spawned model. This can be helpful, if you imported the same object multiple times. By pressing the *Delete* button, you can remove an object from the scene.
 
-<img src="https://user-images.githubusercontent.com/34074975/215343719-535c8df7-4dc4-48b5-a225-53dfcb0ceb11.png" width="30%">
+<img src="https://user-images.githubusercontent.com/34074975/215348478-02ae944a-40be-42d3-8df9-ca5e3a26039a.png" width="70%">
 
 ### The Harddrive Tab
-In the Harddrive Tab
+In the Harddrive Tab, you are able to see all the model files that were downloaded to your local storage. From there, you can also import your downloaded models or delete the model files. When you delete the file of a currently spawned object, it will not disappear. Instead, the *Import* button of this object will become a *Download* button in the Session Browser, so that you can download it from there again.<br>
+For example, on the right-hand side, you can see a Session Browser where the file of the second entry was deleted.
+
+<img src="https://user-images.githubusercontent.com/34074975/215349240-e54fe1a2-51bf-4a57-bc4c-0b19e6eac451.png" width="40%">
+<img src="https://user-images.githubusercontent.com/34074975/215349869-88a4444f-9329-4730-8953-06bd71575416.png" width="36%">
+
+## Error Handling
+- When an erroneous URL is given, the Search Browser will show an error notice.
+- For some .glb files, the import module that we use is not able to import these. When this happens, you will see an error item in your Harddrive Browser that you can delete.
 
 ## Known Issues
-
+- 
 
