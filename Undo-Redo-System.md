@@ -17,7 +17,8 @@ The Undo-Redo-Menu can be accessed in the [Main Menu](https://github.com/rwth-ac
 
 By pressing the “Follow Me” button, the button following the player can be toggled on or off. For undoing and redoing actions you can press the “Undo” and “Redo” buttons which will indicate by their grey color if there is no action to be undone or redone.
 
-![Untitled](https://user-images.githubusercontent.com/115874402/215344936-a6a14a9f-f183-44c1-8039-624614ab00c0.png)
+![image](https://user-images.githubusercontent.com/115874402/215358314-5d78bc15-d599-42ac-b940-53d707a4a6b5.png)
+
 
 The “History” button opens a new menu - the Undo-History menu. This menu displays the history of the actions that have been executed through which can be scrolled via the “Up” and “Down” buttons. In order to follow where the current state is, the correspondent action is changed to a blue color. Additionally, by pressing the square buttons on the left side of the menu the associated state is restored. Just like the Undo-Redo-Menu, the “Follow Me” behavior can be toggled. 
 
