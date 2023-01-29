@@ -1,11 +1,11 @@
 The **Undo-Redo-System** is a tool that can be used to undo and redo various actions. The actions that are currently supported are the following:
 * Creating menus
-* Positioning, scaling, rotating of objects using the AppBar
+* Positioning, scaling and rotating of objects using the AppBar
 * Resizing of the [Kanban Board Columns](https://github.com/rwth-acis/VIAProMa/wiki/Kanban-Board-Column) via the handles
 * Resizing of the [Progress Bar](https://github.com/rwth-acis/VIAProMa/wiki/Progress-Bar) via the handles
 * Creating objects from the [Visualization Shelf](https://github.com/rwth-acis/VIAProMa/wiki/Visualizations) 
-* Moving shelfes
-* Deleting [Visualizations](https://github.com/rwth-acis/VIAProMa/wiki/Visualizations) and shelfes
+* Moving shelves
+* Removing [Visualizations](https://github.com/rwth-acis/VIAProMa/wiki/Visualizations) and shelves
 
 
 The system can be extended by implemeting a command for any function of the project (for developers).
